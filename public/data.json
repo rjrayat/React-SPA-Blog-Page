@@ -1,0 +1,52 @@
+[
+  { 
+    "id":1,
+    "cover_img": "https://picsum.photos/800/400?random=1",
+    "author_img": "https://randomuser.me/api/portraits/men/32.jpg",
+    "author_name": "Arman Hossain",
+    "posted_date": "2025-09-01",
+    "reading_duration": 5,
+    "title": "Mastering React Hooks in 2025",
+    "hash_tag": ["#React", "#JavaScript", "#Frontend"]
+  },
+  { 
+    "id":2,
+    "cover_img": "https://picsum.photos/800/400?random=2",
+    "author_img": "https://randomuser.me/api/portraits/women/44.jpg",
+    "author_name": "Nusrat Jahan",
+    "posted_date": "2025-08-22",
+    "reading_duration": 7,
+    "title": "Tailwind CSS Best Practices for Modern UI",
+    "hash_tag": ["#TailwindCSS", "#UIUX", "#CSS"]
+  },
+  {
+    "id":3,
+    "cover_img": "https://picsum.photos/800/400?random=3",
+    "author_img": "https://randomuser.me/api/portraits/men/12.jpg",
+    "author_name": "Rakibul Islam",
+    "posted_date": "2025-07-15",
+    "reading_duration": 6,
+    "title": "A Beginner's Guide to Vite and React",
+    "hash_tag": ["#Vite", "#ReactJS", "#WebDev"]
+  },
+  {
+    "id":4,
+    "cover_img": "https://picsum.photos/800/400?random=4",
+    "author_img": "https://randomuser.me/api/portraits/women/28.jpg",
+    "author_name": "Sadia Ahmed",
+    "posted_date": "2025-09-03",
+    "reading_duration": 4,
+    "title": "Why TypeScript is Taking Over JavaScript",
+    "hash_tag": ["#TypeScript", "#JavaScript", "#Coding"]
+  },
+  {
+    "id":5,
+    "cover_img": "https://picsum.photos/800/400?random=5",
+    "author_img": "https://randomuser.me/api/portraits/men/51.jpg",
+    "author_name": "Mehedi Hasan",
+    "posted_date": "2025-08-30",
+    "reading_duration": 8,
+    "title": "Building Scalable Web Apps with Next.js",
+    "hash_tag": ["#NextJS", "#WebDevelopment", "#FullStack"]
+  }
+]
